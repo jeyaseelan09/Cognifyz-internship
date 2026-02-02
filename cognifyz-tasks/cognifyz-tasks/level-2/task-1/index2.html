@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations Grid</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .box {
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid #ff6f61;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .box p {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+            margin-top: 10px;
+        }
+
+        .box .description {
+            font-size: 0.9rem;
+            color: #666;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="text-center mb-4" style="color: #333; font-weight: bold;">Explore Beautiful Travel Destinations</h1>
+        <div class="row">
+            <!-- Destination 1 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=2073&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Paris">
+                    <p>Paris, France</p>
+                    <div class="description">
+                        Known as the "City of Light," Paris is famous for its art, culture, and iconic landmarks like the Eiffel Tower and Louvre Museum.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 2 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1936&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tokyo">
+                    <p>Tokyo, Japan</p>
+                    <div class="description">
+                        A bustling metropolis blending modernity and tradition, Tokyo offers vibrant neighborhoods, delicious cuisine, and rich history.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 3 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1514214246283-d427a95c5d2f?q=80&w=1930&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="New York">
+                    <p>New York, USA</p>
+                    <div class="description">
+                        The "Big Apple" is known for its iconic skyline, Broadway shows, Central Park, and diverse cultural experiences.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 4 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bali">
+                    <p>Bali, Indonesia</p>
+                    <div class="description">
+                        A tropical paradise known for its stunning beaches, lush rice terraces, and vibrant cultural heritage.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 5 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Santorini">
+                    <p>Santorini, Greece</p>
+                    <div class="description">
+                        Famous for its whitewashed buildings, blue-domed churches, and breathtaking sunsets over the Aegean Sea.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 6 -->
+            <div class="col-md-4 col-sm-6 col-12">
+                <div class="box p-3 border">
+                    <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sydney">
+                    <p>Sydney, Australia</p>
+                    <div class="description">
+                        Home to the iconic Sydney Opera House, stunning harbor views, and beautiful beaches like Bondi.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Responsive Cards - Cities</title>
+
+  <!-- Bulma CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css" rel="stylesheet">
+
+  <style>
+    /* Custom Styles */
+    body {
+      background: black;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      margin: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 15px;
+      background: white;
+      overflow: hidden;
+      border: none;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+    }
+
+    .card-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px 15px 0 0;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .title {
+      color: #2c3e50;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      color: #7f8c8d;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .content {
+      color: #34495e;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .media-content {
+      padding: 10px 0;
+    }
+
+    .columns {
+      margin: 0 auto;
+      max-width: 1200px;
+    }
+
+    .column {
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <section class="section">
+    <div class="container">
+      <div class="columns is-multiline is-centered">
+        <!-- Card 1 -->
+        <div class="column is-12-mobile is-6-tablet is-4-desktop">
+          <div class="card">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/New_york_times_square-terabass.jpg" alt="New York City">
+              </figure>
+            </div>
+            <div class="card-content">
+              <div class="media">
+                <div class="media-content">
+                  <p class="title is-4">New York City</p>
+                  <p class="subtitle is-6">The City That Never Sleeps</p>
+                </div>
+              </div>
+              <div class="content">
+                New York City is one of the most iconic cities in the world. Known for its skyscrapers, vibrant culture, and never-ending energy, NYC is home to some of the most famous landmarks, including Times Square, Central Park, and the Statue of Liberty.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="column is-12-mobile is-6-tablet is-4-desktop">
+          <div class="card">
+            <div class="card-image">
+              <figure class="image is-4by3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Paris_Night.jpg" alt="Paris">
+              </figure>
+            </div>
+            <div class="card-content">
+              <div class="media">
+                <div class="media-content">
+                  <p class="title is-4">Paris</p>
+                  <p class="subtitle is-6">The City of Light</p>
+                </div>
+              </div>
+              <div class="content">
+                Paris, the capital of France, is known for its rich history, stunning architecture, and romantic ambiance. From the Eiffel Tower to the Louvre Museum, the city is a hub of culture, art, and gastronomy.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+
+
+

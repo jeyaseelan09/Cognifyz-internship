@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Website</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: #3498db;
+            padding: 20px;
+            margin: 15px;
+            width: 30%;
+            min-width: 250px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            color: white;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 1024px) {
+            .card {
+                width: 45%; 
+            }
+        }
+        
+        @media screen and (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            .card {
+                width: 100%; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Innovative Web Solutions</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+        </ul>
+    </nav>
+
+    <div class="wrapper">
+        <div class="card">What is Cloud Computing? <br> <br>
+            Cloud computing refers to the delivery of computing services—such as storage, processing, and networking—over the internet. It allows businesses and individuals to access resources on-demand without managing physical infrastructure.</div>
+        <div class="card">What is Artificial Intelligence? <br> <br>
+            Artificial Intelligence (AI) is the simulation of human intelligence in machines. These systems are designed to perform tasks like learning, reasoning, problem-solving, and decision-making, often surpassing human capabilities.</div>
+        <div class="card">What is Blockchain Technology? <br> <br>
+            Blockchain is a decentralized digital ledger that records transactions across multiple computers. It ensures transparency, security, and immutability, making it ideal for applications like cryptocurrencies and supply chain management.</div>
+    </div>
+
+    <footer>
+        <p>© 2025 Innovative Web Solutions. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

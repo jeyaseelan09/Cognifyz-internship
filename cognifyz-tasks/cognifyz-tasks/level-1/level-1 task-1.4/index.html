@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Magic Button: A Colorful Journey</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0f0f0; /* Light background for contrast */
+    }
+
+    #colorButton {
+      padding: 10px 20px;
+      font-size: 16px;
+      color: white;
+      background-color: blue;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease; /* Added transitions for transform and text color */
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
+    }
+
+    #colorButton:hover {
+      transform: scale(1.1); /* Button grows slightly on hover */
+    }
+  </style>
+</head>
+<body>
+  <button id="colorButton">Click me</button>
+
+  <script>
+    const button = document.getElementById("colorButton");
+
+    button.addEventListener("click", () => {
+      // Generate a random background color
+      const randomBgColor = `#${Math.floor(Math.random() * 16777215).toString(16)}`;
+      button.style.backgroundColor = randomBgColor;
+
+      // Generate a random text color (contrast to background)
+      const randomTextColor = `#${Math.floor(Math.random() * 16777215).toString(16)}`;
+      button.style.color = randomTextColor;
+    });
+  </script>
+</body>
+</html>

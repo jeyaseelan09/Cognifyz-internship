@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #757e72;
+}
+
+.navbar {
+    background-color: rgba(27, 7, 22, 0.6); /* Adjusted RGBA for better readability */
+    padding: 15px 25px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between; /* Better alignment of nav items */
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(230, 18, 113);
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #3a08a5;
+}
+
+.nav-links a:active {
+    color: aqua;
+}

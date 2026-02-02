@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: blueviolet;
+    color: brown;
+}
+
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 20px;
+    background-color:azure;
+    border: solid;
+    border-color: rgb(223, 156, 156);
+    border-radius: 20px;
+}
+
+/* Heading styling */
+h1 {
+    font-size: 2.5rem;
+    color: #dc16b1;
+    margin-bottom: 30px;
+}
+
+h2{
+    font-size: 1.5rem;
+    color:rgb(12, 238, 42);
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+    border: solid;
+    border-radius: 20px;
+    border-color: rgb(236, 21, 21);
+}
+

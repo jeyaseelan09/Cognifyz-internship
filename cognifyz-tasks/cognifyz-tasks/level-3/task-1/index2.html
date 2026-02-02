@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            max-width: 1200px;
+            width: 90%;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .modal-content img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close-btn:hover {
+            color: #ff4757;
+        }
+    </style>
+</head>
+<body>
+    <h1>Plants Image Gallery</h1>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="https://hgtvhome.sndimg.com/content/dam/images/hgtv/fullset/2018/5/23/0/shutterstock_211989697_topimages_chinese-hibiscus.jpg.rend.hgtvcom.1280.960.85.suffix/1527091860274.webp" alt="Hibiscus Flower" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYuZl-5fvdRirCOQNmp81ai4pzSsOVR96yQ&s" alt="Tropical Plant" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRncA7gUawFN6qvBNVmwdZH2R8r7GYsNlvWow&s" alt="Green Leaves" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://hydrangeasblue.com/wp-content/uploads/2017/11/screen-shot-2017-11-15-at-9-49-17-am.png?w=471" alt="Hydrangeas" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://img.staticmb.com/mbcontent/images/uploads/2024/5/types-of-hibiscus-flowers.jpg" alt="Hibiscus Varieties" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://www.thespruce.com/thmb/FNVq3IYvwKC6xM9efoDubGm6Nk4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/hibiscus-growing-guide-5192541-01-55d783c687804d64818f62e50c0b5856.JPG" alt="Hibiscus Guide" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuFRqW1SFUP4t0tLTcGww4qGEILc5wkA2TOQ&s" alt="Pink Flowers" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://www.epicgardening.com/wp-content/uploads/2023/09/hibiscus-varieties-1600x900.jpeg" alt="Hibiscus Types" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgJelsPyaIP8eaMP-NhYHUHFMAtLAN7MSFnA&s" alt="Yellow Flowers" onclick="openModal(this)">
+        </div>
+        <div class="gallery-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7vBh-IUfYHMujRt4eICNO3WVgaWH8_18OQ&s" alt="Red Flowers" onclick="openModal(this)">
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal" onclick="closeModal()">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg" src="" alt="">
+    </div>
+
+    <script>
+        // Function to open the modal and display the clicked image
+        function openModal(imgElement) {
+            const modal = document.getElementById('modal');
+            const modalImg = document.getElementById('modalImg');
+            modal.style.display = 'flex';
+            modalImg.src = imgElement.src;
+        }
+
+        // Function to close the modal
+        function closeModal() {
+            const modal = document.getElementById('modal');
+            modal.style.display = 'none';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time to Shine! 🌟</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f0f8ff;
+      text-align: center;
+      margin-top: 50px;
+      color: #333;
+    }
+    h1 {
+      font-size: 3em;
+      color: #4CAF50;
+    }
+    p {
+      font-size: 1.5em;
+      color: #666;
+    }
+  </style>
+  <script>
+    window.onload = function() {
+      const currentDate = new Date(); // Get current date and time
+      const currentHour = currentDate.getHours(); // Get current hour (0-23)
+      const currentMinutes = currentDate.getMinutes(); // Get current minutes (0-59)
+      const currentTime = `${currentHour}:${currentMinutes < 10 ? '0' + currentMinutes : currentMinutes}`; // Format time with leading zero if needed
+
+      let greetingMessage;
+
+      // Determine the greeting based on the current hour
+      if (currentHour >= 5 && currentHour < 12) {
+        greetingMessage = "Good Morning, Bright Soul! 🌞";
+      } else if (currentHour >= 12 && currentHour < 18) {
+        greetingMessage = "Good Afternoon, Sunshine! ☀️";
+      } else if (currentHour >= 18 && currentHour < 21) {
+        greetingMessage = "Good Evening, Star Gazer! 🌙";
+      } else {
+        greetingMessage = "Good Night, Dreamer! 🌌";
+      }
+
+      // Display the greeting with the current time in an alert box
+      alert(`${greetingMessage} The current time is ${currentTime}.`);
+    };
+  </script>
+</head>
+<body>
+  <h1>Welcome to the World of Time!</h1>
+  <p>Check your greeting message with the time.</p>
+</body>
+</html>

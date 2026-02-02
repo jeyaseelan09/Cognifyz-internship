@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Technologies-internship</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #6a11cb, #2575fc, #ff7e5f, #feb47b);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1, h2, h3 {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Header */
+        header {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent overlay */
+            color: #fff;
+            padding: 60px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            font-weight: 700;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.4rem;
+            margin-top: 15px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            opacity: 0.8;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: #2575fc;
+            margin-top: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        /* Sections */
+        .intro, .highlights, .qualifications, .testimonials, .faq {
+            margin-bottom: 40px;
+        }
+
+        .intro p, .highlights ul, .qualifications ul, .testimonials p, .faq p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        .highlights ul, .qualifications ul {
+            list-style-type: disc;
+            padding-left: 25px;
+        }
+
+        .highlights ul li, .qualifications ul li {
+            margin-bottom: 12px;
+            transition: color 0.3s ease;
+        }
+
+        .highlights ul li:hover, .qualifications ul li:hover {
+            color: #2575fc;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: rgba(37, 117, 252, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .testimonials h2 {
+            color: #2575fc;
+        }
+
+        .testimonials p {
+            font-style: italic;
+            color: #333;
+        }
+
+        /* FAQ */
+        .faq {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .faq h2 {
+            color: #2575fc;
+        }
+
+        .faq p {
+            color: #555;
+        }
+
+        /* Call to Action */
+        .cta {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #2575fc, #6a11cb);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: #2575fc;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #6a11cb;
+            text-decoration: underline;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.4rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #2575fc;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Web Development">
+        <h1>Web Development Internship Opportunities</h1>
+        <p>via Cognifyz Technologies</p>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>About the Internship</h2>
+            <p>
+                Join Cognifyz Technologies for an exciting Web Developer Internship program! 
+                This internship offers a unique opportunity to gain hands-on experience in web development, 
+                working on real-world projects under the guidance of experienced mentors. 
+                The program runs for your selection of <strong>1 or 2 months</strong>, with flexible start dates.
+            </p>
+        </section>
+
+        <section class="highlights">
+            <h2>Benefits of the Internship</h2>
+            <ul>
+                <li><b>Real-World Experience And Mentorship</b></li>
+                <li>Work on cutting-edge technologies and tools.</li>
+                <li>Receive mentorship from industry experts.</li>
+                <li>Enhance your portfolio with live projects.</li>
+                <li>Opportunity for a full-time role based on performance.</li>
+            </ul>
+        </section>
+
+        <section class="qualifications">
+            <h2>Desired Skills And Technologies</h2>
+            <ul>
+                <li>Proficiency in HTML, CSS, and JavaScript.</li>
+                <li>Familiarity with front-end frameworks like React or Angular.</li>
+                <li>Basic understanding of back-end technologies (Node.js, Python, etc.).</li>
+                <li>Knowledge of version control systems (e.g., Git).</li>
+                <li>Strong problem-solving and communication skills.</li>
+            </ul>
+        </section>
+
+        <section class="testimonials">
+            <h2>What Our Interns Say</h2>
+            <p>
+                "The internship at Cognifyz Technologies was a game-changer for me. I gained practical experience and mentorship that helped me land my first job as a web developer!" - <strong>John Doe</strong>
+            </p>
+            <p>
+                "I loved the flexibility and the real-world projects. It was a great learning experience!" - <strong>Jane Smith</strong>
+            </p>
+        </section>
+
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <p>
+                <strong>Q: Is this internship remote?</strong><br>
+                A: Yes, the internship is fully remote, allowing you to work from anywhere.
+            </p>
+            <p>
+                <strong>Q: Will I receive a certificate?</strong><br>
+                A: Yes, all interns receive a certificate upon successful completion of the program.
+            </p>
+            <p>
+                <strong>Q: Are there any prerequisites?</strong><br>
+                A: Basic knowledge of web development is required. Familiarity with HTML, CSS, and JavaScript is a must.
+            </p>
+            <p>
+                <strong>Q: Is there a stipend?</strong><br>
+                A: Yes, a stipend is provided based on performance and project completion.
+            </p>
+        </section>
+
+        <section class="cta">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScd5TRLHUVC8kle_6k4JceWTcfknRoNsuRB6Q4ymhGrAIsnSA/viewform" class="cta-button" target="_blank">Apply Now</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>Contact us for inquiries:</p>
+        <div class="social-links">
+            <a href="mailto:contact@cognifyz.com" title="Email">
+                <i class="fas fa-envelope"></i> contact@cognifyz.com
+            </a>
+            <a href="https://www.instagram.com/cognifyz_tech" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i> @cognifyz_tech
+            </a>
+            <a href="https://www.linkedin.com/company/cognifyz-technologies" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i> @cognifyz-Technologies
+            </a>
+        </div>
+        <p>&copy; 2025 Cognifyz Technologies. All rights reserved.</p>
+    </footer>
+</body>
+</html>
